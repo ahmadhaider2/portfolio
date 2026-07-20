@@ -1,0 +1,1626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ahmad Ali Haider | Portfolio</title>
+
+<meta name="description" content="Professional Video Editor, Motion Graphics Artist, VFX, CGI, E-commerce Specialist">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+<style>
+
+:root{
+
+--bg:#0b0b0b;
+--bg2:#111;
+--card:#181818;
+--red:#ff0000;
+--text:#fff;
+--gray:#9d9d9d;
+--border:rgba(255,255,255,.08);
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:var(--bg);
+color:white;
+overflow-x:hidden;
+
+}
+
+body::before{
+
+content:'';
+position:fixed;
+width:600px;
+height:600px;
+background:#ff000020;
+filter:blur(160px);
+
+top:-200px;
+left:-200px;
+
+z-index:-1;
+
+}
+
+body::after{
+
+content:'';
+
+position:fixed;
+
+width:500px;
+height:500px;
+
+background:#ff000010;
+
+right:-200px;
+bottom:-200px;
+
+filter:blur(170px);
+
+z-index:-1;
+
+}
+
+section{
+
+padding:90px 10%;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:white;
+
+}
+
+img{
+
+max-width:100%;
+
+display:block;
+
+}
+
+/*====================
+
+NAVBAR
+
+=====================*/
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+z-index:999;
+
+backdrop-filter:blur(16px);
+
+background:rgba(15,15,15,.55);
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+nav{
+
+max-width:1300px;
+
+margin:auto;
+
+padding:18px 30px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:800;
+
+color:#fff;
+
+}
+
+.logo span{
+
+color:var(--red);
+
+}
+
+.nav-links{
+
+display:flex;
+
+gap:40px;
+
+}
+
+.nav-links a{
+
+transition:.35s;
+
+font-weight:500;
+
+}
+
+.nav-links a:hover{
+
+color:var(--red);
+
+}
+
+.menu{
+
+display:none;
+
+font-size:28px;
+
+cursor:pointer;
+
+}
+
+/*====================
+
+HERO
+
+====================*/
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+gap:70px;
+
+}
+
+.hero-left{
+
+flex:1;
+
+}
+
+.hero-left h3{
+
+font-size:24px;
+
+font-weight:400;
+
+color:var(--gray);
+
+margin-bottom:15px;
+
+}
+
+.hero-left h1{
+
+font-size:68px;
+
+line-height:1.1;
+
+margin-bottom:20px;
+
+}
+
+.hero-left h1 span{
+
+color:var(--red);
+
+}
+
+.typing{
+
+font-size:28px;
+
+color:#ddd;
+
+height:45px;
+
+margin-bottom:25px;
+
+}
+
+.hero-left p{
+
+color:#bfbfbf;
+
+line-height:1.9;
+
+max-width:650px;
+
+margin-bottom:35px;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:16px 34px;
+
+border-radius:60px;
+
+font-weight:600;
+
+transition:.4s;
+
+display:inline-flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.btn-primary{
+
+background:var(--red);
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 0 30px #ff000070;
+
+}
+
+.btn-outline{
+
+border:2px solid var(--red);
+
+}
+
+.btn-outline:hover{
+
+background:var(--red);
+
+}
+
+/* Hero Image */
+
+.hero-right{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.profile{
+
+width:420px;
+
+height:420px;
+
+border-radius:50%;
+
+padding:10px;
+
+background:linear-gradient(45deg,#ff0000,#3f0000);
+
+}
+
+.profile img{
+
+width:100%;
+
+height:100%;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:8px solid #111;
+
+}
+
+/* Floating */
+
+.profile{
+
+animation:float 5s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-20px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.hero{
+
+flex-direction:column-reverse;
+
+text-align:center;
+
+padding-top:120px;
+
+height:auto;
+
+}
+
+.hero-left h1{
+
+font-size:48px;
+
+}
+
+.hero-left p{
+
+margin:auto auto 35px;
+
+}
+
+.buttons{
+
+justify-content:center;
+
+}
+
+.profile{
+
+width:300px;
+
+height:300px;
+
+}
+
+.nav-links{
+
+position:absolute;
+
+top:82px;
+
+left:0;
+
+width:100%;
+
+background:#111;
+
+display:none;
+
+flex-direction:column;
+
+padding:30px;
+
+}
+
+.nav-links.active{
+
+display:flex;
+
+}
+
+.menu{
+
+display:block;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+Ahmad<span>.</span>
+
+</div>
+
+<div class="nav-links" id="navLinks">
+
+<a href="#">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#services">Services</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#portfolio">Portfolio</a>
+
+<a href="#contact">Contact</a>
+
+</div>
+
+<div class="menu" id="menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h3>Hello, I'm</h3>
+
+<h1>
+
+Ahmad Ali <span>Haider</span>
+
+</h1>
+
+<div class="typing">
+
+<span id="typing"></span>
+
+</div>
+
+<p>
+
+Professional Video Editor, Motion Graphics Artist, CGI & VFX Specialist, WordPress Developer and E-commerce Specialist helping brands create premium visual content that converts.
+
+</p>
+
+<div class="buttons">
+
+<a href="#" class="btn btn-primary">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Hire Me
+
+</a>
+
+<a href="#" class="btn btn-outline">
+
+<i class="fa-solid fa-download"></i>
+
+Download CV
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="profile">
+
+<img src="profile.jpg" alt="Profile">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+ABOUT SECTION
+=========================== -->
+
+<section id="about">
+
+<div class="section-title">
+<h2>About Me</h2>
+<p>Who I Am</p>
+</div>
+
+<div class="about-grid">
+
+<div class="about-image">
+
+<img src="profile.jpg" alt="Ahmad Ali Haider">
+
+</div>
+
+<div class="about-content">
+
+<h3>Professional Video Editor & E-commerce Specialist</h3>
+
+<p>
+
+I'm Ahmad Ali Haider, a creative freelancer specializing in
+Professional Video Editing, Motion Graphics, VFX, CGI Product Ads,
+WordPress Development and E-commerce solutions.
+
+I help businesses and brands create premium content that attracts,
+engages and converts customers.
+
+</p>
+
+<div class="about-info">
+
+<div>
+<h4>Experience</h4>
+<span>5+ Years</span>
+</div>
+
+<div>
+<h4>Projects</h4>
+<span>500+</span>
+</div>
+
+<div>
+<h4>Clients</h4>
+<span>Worldwide</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+SERVICES
+=========================== -->
+
+<section id="services">
+
+<div class="section-title">
+
+<h2>My Services</h2>
+
+<p>What I Do</p>
+
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<i class="fa-solid fa-film"></i>
+
+<h3>Video Editing</h3>
+
+<p>
+
+Professional editing for YouTube,
+Facebook, Instagram,
+TikTok and Commercial Brands.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+
+<h3>Motion Graphics</h3>
+
+<p>
+
+Modern motion graphics,
+titles,
+logo animations
+and social media creatives.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-cube"></i>
+
+<h3>CGI Ads</h3>
+
+<p>
+
+3D Product Commercials,
+Creative Ads,
+High Quality CGI Animation.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-camera"></i>
+
+<h3>UGC Ads</h3>
+
+<p>
+
+Short-form UGC style ads
+for eCommerce brands.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<h3>E-commerce</h3>
+
+<p>
+
+Amazon
+
+eBay
+
+Shopify
+
+WordPress
+
+Store Management.
+
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-globe"></i>
+
+<h3>Website Design</h3>
+
+<p>
+
+Responsive Portfolio Websites
+Landing Pages
+Business Websites
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+SKILLS
+=========================== -->
+
+<section id="skills">
+
+<div class="section-title">
+
+<h2>Professional Skills</h2>
+
+<p>My Expertise</p>
+
+</div>
+
+<div class="skill">
+
+<div class="skill-top">
+
+<span>Adobe Premiere Pro</span>
+
+<span>95%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:95%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<div class="skill-top">
+
+<span>After Effects</span>
+
+<span>90%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:90%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<div class="skill-top">
+
+<span>Blender</span>
+
+<span>85%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:85%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<div class="skill-top">
+
+<span>WordPress</span>
+
+<span>88%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:88%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<div class="skill-top">
+
+<span>Amazon & eBay</span>
+
+<span>90%</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:90%"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+/* ========= SECTION TITLE ========= */
+
+.section-title{
+
+text-align:center;
+
+margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+font-size:42px;
+
+margin-bottom:10px;
+
+}
+
+.section-title p{
+
+color:#999;
+
+}
+
+/* ========= ABOUT ========= */
+
+.about-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.about-image img{
+
+border-radius:20px;
+
+}
+
+.about-content h3{
+
+font-size:34px;
+
+margin-bottom:20px;
+
+}
+
+.about-content p{
+
+color:#bbb;
+
+line-height:1.9;
+
+}
+
+.about-info{
+
+display:flex;
+
+gap:40px;
+
+margin-top:40px;
+
+}
+
+.about-info h4{
+
+color:#ff0000;
+
+}
+
+/* ========= SERVICES ========= */
+
+.services-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+}
+
+.service-card{
+
+background:#181818;
+
+padding:35px;
+
+border-radius:18px;
+
+transition:.4s;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.service-card:hover{
+
+transform:translateY(-12px);
+
+border-color:#ff0000;
+
+}
+
+.service-card i{
+
+font-size:40px;
+
+color:#ff0000;
+
+margin-bottom:20px;
+
+}
+
+.service-card h3{
+
+margin-bottom:15px;
+
+}
+
+.service-card p{
+
+color:#aaa;
+
+line-height:1.8;
+
+}
+
+/* ========= SKILLS ========= */
+
+.skill{
+
+margin-bottom:30px;
+
+}
+
+.skill-top{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:10px;
+
+}
+
+.bar{
+
+height:12px;
+
+background:#222;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+.fill{
+
+height:100%;
+
+background:#ff0000;
+
+border-radius:20px;
+
+}
+
+@media(max-width:900px){
+
+.about-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.about-info{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+}
+
+</style>
+
+<!-- ===========================
+PORTFOLIO
+=========================== -->
+
+<section id="portfolio">
+
+    <div class="section-title">
+        <h2>My Portfolio</h2>
+        <p>Recent Projects</p>
+    </div>
+
+    <div class="portfolio-grid">
+
+        <div class="portfolio-card">
+            <img src="images/project1.jpg" alt="">
+            <div class="overlay">
+                <h3>Commercial Video Editing</h3>
+                <p>Adobe Premiere Pro</p>
+            </div>
+        </div>
+
+        <div class="portfolio-card">
+            <img src="images/project2.jpg" alt="">
+            <div class="overlay">
+                <h3>Motion Graphics</h3>
+                <p>After Effects</p>
+            </div>
+        </div>
+
+        <div class="portfolio-card">
+            <img src="images/project3.jpg" alt="">
+            <div class="overlay">
+                <h3>CGI Product Ad</h3>
+                <p>Blender</p>
+            </div>
+        </div>
+
+        <div class="portfolio-card">
+            <img src="images/project4.jpg" alt="">
+            <div class="overlay">
+                <h3>WordPress Website</h3>
+                <p>Responsive Design</p>
+            </div>
+        </div>
+
+        <div class="portfolio-card">
+            <img src="images/project5.jpg" alt="">
+            <div class="overlay">
+                <h3>Amazon Store</h3>
+                <p>E-commerce</p>
+            </div>
+        </div>
+
+        <div class="portfolio-card">
+            <img src="images/project6.jpg" alt="">
+            <div class="overlay">
+                <h3>Social Media Ads</h3>
+                <p>Facebook • Instagram</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+EXPERIENCE
+=========================== -->
+
+<section id="experience">
+
+<div class="section-title">
+<h2>Experience</h2>
+<p>Professional Journey</p>
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Professional Video Editor</h3>
+<span>2021 - Present</span>
+<p>Editing premium videos for international brands and creators.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Motion Graphics Designer</h3>
+<span>2022 - Present</span>
+<p>Creating high-end animations, logo reveals and advertising videos.</p>
+</div>
+
+<div class="timeline-item">
+<h3>E-commerce Specialist</h3>
+<span>2019 - Present</span>
+<p>Amazon, eBay, Shopify and WordPress management.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+CONTACT
+=========================== -->
+
+<section id="contact">
+
+<div class="section-title">
+<h2>Contact Me</h2>
+<p>Let's Work Together</p>
+</div>
+
+<form class="contact-form">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="text" placeholder="Subject">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button class="btn btn-primary">
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<style>
+
+/* Portfolio */
+
+.portfolio-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+
+}
+
+.portfolio-card{
+
+position:relative;
+overflow:hidden;
+border-radius:18px;
+cursor:pointer;
+
+}
+
+.portfolio-card img{
+
+width:100%;
+height:260px;
+object-fit:cover;
+transition:.5s;
+
+}
+
+.portfolio-card:hover img{
+
+transform:scale(1.1);
+
+}
+
+.overlay{
+
+position:absolute;
+left:0;
+bottom:-100%;
+width:100%;
+background:rgba(0,0,0,.82);
+padding:25px;
+transition:.5s;
+
+}
+
+.portfolio-card:hover .overlay{
+
+bottom:0;
+
+}
+
+/* Timeline */
+
+.timeline{
+
+display:flex;
+flex-direction:column;
+gap:30px;
+
+}
+
+.timeline-item{
+
+background:#181818;
+padding:30px;
+border-radius:16px;
+border-left:4px solid #ff0000;
+
+}
+
+.timeline-item span{
+
+color:#ff0000;
+display:block;
+margin:10px 0;
+
+}
+
+/* Contact */
+
+.contact-form{
+
+max-width:750px;
+margin:auto;
+
+display:flex;
+flex-direction:column;
+gap:20px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+padding:18px;
+
+background:#181818;
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:12px;
+
+color:white;
+
+font-size:16px;
+
+outline:none;
+
+}
+
+.contact-form textarea{
+
+resize:vertical;
+
+}
+
+.contact-form button{
+
+border:none;
+
+cursor:pointer;
+
+align-self:flex-start;
+
+}
+
+</style>
+
+<!-- ===========================
+FOOTER
+=========================== -->
+
+<footer class="footer">
+
+<div class="footer-content">
+
+<h2>Ahmad Ali Haider</h2>
+
+<p>
+
+Professional Video Editor • Motion Graphics • CGI • VFX • WordPress • E-commerce
+
+</p>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+<p class="copyright">
+
+© 2026 Ahmad Ali Haider. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- Back To Top -->
+
+<button id="topBtn">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+<style>
+
+/* Footer */
+
+.footer{
+
+background:#090909;
+
+padding:70px 20px;
+
+text-align:center;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.footer h2{
+
+font-size:36px;
+
+margin-bottom:15px;
+
+}
+
+.footer p{
+
+color:#999;
+
+line-height:1.8;
+
+}
+
+.social-icons{
+
+display:flex;
+
+justify-content:center;
+
+gap:18px;
+
+margin:35px 0;
+
+}
+
+.social-icons a{
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+background:#181818;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:22px;
+
+transition:.35s;
+
+}
+
+.social-icons a:hover{
+
+background:#ff0000;
+
+transform:translateY(-8px);
+
+}
+
+.copyright{
+
+margin-top:20px;
+
+font-size:15px;
+
+}
+
+/* Back To Top */
+
+#topBtn{
+
+position:fixed;
+
+right:30px;
+
+bottom:30px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#ff0000;
+
+color:#fff;
+
+font-size:20px;
+
+cursor:pointer;
+
+display:none;
+
+z-index:999;
+
+box-shadow:0 0 25px rgba(255,0,0,.4);
+
+}
+
+</style>
+
+<script>
+
+/* Mobile Menu */
+
+const menu=document.getElementById("menu");
+
+const nav=document.getElementById("navLinks");
+
+menu.onclick=()=>{
+
+nav.classList.toggle("active");
+
+};
+
+/* Typing Effect */
+
+const words=[
+
+"Professional Video Editor",
+
+"Motion Graphics Artist",
+
+"CGI & VFX Specialist",
+
+"WordPress Developer",
+
+"E-commerce Specialist"
+
+];
+
+let wordIndex=0;
+
+let charIndex=0;
+
+let deleting=false;
+
+const typing=document.getElementById("typing");
+
+function type(){
+
+const current=words[wordIndex];
+
+if(!deleting){
+
+typing.textContent=current.substring(0,charIndex++);
+
+if(charIndex>current.length){
+
+deleting=true;
+
+setTimeout(type,1200);
+
+return;
+
+}
+
+}else{
+
+typing.textContent=current.substring(0,charIndex--);
+
+if(charIndex<0){
+
+deleting=false;
+
+wordIndex=(wordIndex+1)%words.length;
+
+}
+
+}
+
+setTimeout(type,deleting?40:90);
+
+}
+
+type();
+
+/* Back To Top */
+
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>400){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+};
+
+topBtn.onclick=function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+/* Scroll Reveal */
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+
+entry.target.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+document.querySelectorAll("section,.service-card,.portfolio-card,.timeline-item").forEach(el=>{
+
+el.style.opacity="0";
+
+el.style.transform="translateY(40px)";
+
+el.style.transition=".8s";
+
+observer.observe(el);
+
+});
+
+</script>
+
+</body>
+
+</html>
